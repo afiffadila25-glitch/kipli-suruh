@@ -250,6 +250,9 @@
           cpuScore = 0;
           playerScoreLabel.textContent = "0";
           cpuScoreLabel.textContent = "0";
+          player.y = (height - paddle.height) / 2;
+          cpu.y = (height - paddle.height) / 2;
+          serve(Math.random() < .5 ? -1 : 1);
         }
         state = "playing";
         hideOverlay();
